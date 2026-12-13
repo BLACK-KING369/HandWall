@@ -1,0 +1,4 @@
+mediapipe==0.10.21
+trimesh
+python-dotenv
+requests
